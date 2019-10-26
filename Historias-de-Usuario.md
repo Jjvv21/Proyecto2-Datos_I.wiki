@@ -1,7 +1,7 @@
 ### Historias de Usuario
 1. Yo como cliente quiero poder seleccionar uno o varios archivos con texto para buscar coincidencias en ellos.
 2. Yo como cliente quiero tener la fecha de creación del archivo para conocerla.
-3. Yo como cliente quiero tener el tamaño del archivo para conocerla.
+3. Yo como cliente quiero tener el tamaño del archivo para conocerlo.
 4. Yo como cliente quiero un panel para visualizar los datos de los archivos seleccionados.
 5. Yo como cliente quiero obtener el nombre del archivo para agregarlo al panel de archivos.
 6. Yo como cliente quiero tener un botón para ordenar por fecha de creación.
