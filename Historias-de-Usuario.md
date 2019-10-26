@@ -10,9 +10,11 @@
 9. Yo como cliente quiero un buscador para encontrar las coincidencias en los archivos seleccionados.
 10. Yo como cliente quiero un panel para poder ver las coincidencias de texto encontradas.
 11. Yo como cliente quiero poder pasar a la siguiente coincidencia para verlas todas.
-12. Yo como cliente quiero poder cambiar de archivo en el panel de coincidencias para verificarlos todos.
-13. Yo como cliente quiero poder abrir el documento para observar la coincidencia.
-14. Yo como cliente quiero poder eliminar los archivos seleccionados para cambiar la selección.
+12. Yo como cliente quiero poder pasar a la anterior coincidencia para revisarlas libremente.
+13. Yo como cliente quiero poder cambiar de archivo en el panel de coincidencias para verificarlos todos.
+14. Yo como cliente quiero poder abrir el documento para observar la coincidencia.
+15. Yo como cliente quiero poder eliminar los archivos seleccionados para cambiar la selección.  
+
 ### Features
 # Interfaz Gráfica:    
 # ⮕ 4, 6, 7, 8, 9, 10, 11, 12, 
